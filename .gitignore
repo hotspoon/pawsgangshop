@@ -8,17 +8,35 @@ conf/
 logs/
 app/sql/
 
-# WordPress sensitive/local files
+# WordPress app: default ignore all
+app/public/*
+
+# Keep only wp-content for code assets
+!app/public/wp-content/
+app/public/wp-content/*
+
+# Keep only custom theme(s)
+!app/public/wp-content/themes/
+app/public/wp-content/themes/*
+!app/public/wp-content/themes/pawsgang/
+
+# Keep only selected plugin(s) that are treated as project code
+!app/public/wp-content/plugins/
+app/public/wp-content/plugins/*
+!app/public/wp-content/plugins/advanced-woo-search/
+!app/public/wp-content/plugins/wp-svg-images/
+
+# Always ignore generated/runtime content
+app/public/wp-content/uploads/
+app/public/wp-content/upgrade/
+app/public/wp-content/cache/
+
+# Sensitive/local files
 app/public/wp-config.php
 app/public/.env
 app/public/.env.*
 app/public/local-phpinfo.php
 app/public/local-xdebuginfo.php
-
-# WordPress generated/runtime data
-app/public/wp-content/uploads/
-app/public/wp-content/upgrade/
-app/public/wp-content/cache/
 
 # Common artifacts
 *.log
