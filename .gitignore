@@ -1,0 +1,27 @@
+# macOS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local (by Flywheel) runtime/config
+conf/
+logs/
+app/sql/
+
+# WordPress sensitive/local files
+app/public/wp-config.php
+app/public/.env
+app/public/.env.*
+app/public/local-phpinfo.php
+app/public/local-xdebuginfo.php
+
+# WordPress generated/runtime data
+app/public/wp-content/uploads/
+app/public/wp-content/upgrade/
+app/public/wp-content/cache/
+
+# Common artifacts
+*.log
+*.sql
+node_modules/
+vendor/
